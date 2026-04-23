@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <!-- ==================== SEO META ETİKETLERİ ==================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Düşler Bahçesi Çiçekçi - Ankara'nın en seçkin çiçekleri. Düğün, doğum günü, özel günler için taze çiçek aranjmanları. Hızlı teslimat, uygun fiyat.">
+    <meta name="keywords" content="çiçekçi, çiçek siparişi, düğün çiçekleri, gül, lale, orkide, çiçek aranjmanı, Ankara çiçekçi, online çiçek">
+    <meta name="author" content="Düşler Bahçesi Çiçekçi">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://duslerbahcesi.com">
+    <meta property="og:title" content="Düşler Bahçesi Çiçekçi | Ankara'nın En Güzel Çiçekleri">
+    <meta property="og:description" content="Özel günlerinizi güzelleştiren taze çiçek aranjmanları. Hemen sipariş verin!">
+    <meta property="og:image" content="./images/og-image.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Düşler Bahçesi Çiçekçi">
+    <meta name="twitter:description" content="Ankara'nın en seçkin çiçekleri">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://duslerbahcesi.com">
+    
+    <title>Düşler Bahçesi Çiçekçi | Ankara'nın En Güzel Çiçekleri</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome İkonlar -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Ana CSS Dosyası -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Logo -->
+                <a href="#" class="logo" aria-label="Düşler Bahçesi Ana Sayfa">
+                    <div class="logo-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Düşler Bahçesi</span>
+                        <span class="logo-sub">Çiçekçi</span>
+                    </div>
+                </a>
+                
+                <!-- Desktop Menü -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#anasayfa" class="nav-link active">Ana Sayfa</a></li>
+                    <li><a href="#hakkimizda" class="nav-link">Hakkımızda</a></li>
+                    <li><a href="#urunler" class="nav-link">Çiçeklerimiz</a></li>
+                    <li><a href="#hizmetler" class="nav-link">Hizmetler</a></li>
+                    <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+                </ul>
+                
+                <!-- Sağ Taraf İkonlar -->
+                <div class="nav-right">
+                    <button class="search-btn" aria-label="Ara">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="tel:+903121234567" class="phone-btn" aria-label="Telefon">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <!-- Mobil Menü Butonu -->
+                    <button class="mobile-toggle" id="mobileToggle" aria-label="Menü">
+                        <span class="hamburger"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- ==================== HERO BÖLÜMÜ ==================== -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line" data-animate="fade-up">Doğanın En Güzel</span>
+                    <span class="title-line highlight" data-animate="fade-up" data-delay="200">Hediyesi</span>
+                </h1>
+                <p class="hero-description" data-animate="fade-up" data-delay="400">
+                    Düşler Bahçesi'nde her çiçek bir hikaye anlatır. Sevdiklerinize en özel hediyeyi 
+                    <strong>organik ve taze çiçeklerimizle</strong> verin. Ankara genelinde <em>ücretsiz teslimat</em>.
+                </p>
+                <div class="hero-buttons" data-animate="fade-up" data-delay="600">
+                    <a href="#urunler" class="btn btn-primary">
+                        <i class="fas fa-shopping-basket"></i>
+                        Çiçekleri Keşfet
+                    </a>
+                    <a href="#iletisim" class="btn btn-outline">
+                        <i class="fas fa-phone-alt"></i>
+                        Hemen Ara
+                    </a>
+                </div>
+                
+                <!-- İstatistikler -->
+                <div class="hero-stats" data-animate="fade-up" data-delay="800">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="15000">0</span>
+                        <span class="stat-label">Mutlu Müşteri</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="500">0</span>
+                        <span class="stat-label">Çiçek Çeşidi</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="25">0</span>
+                        <span class="stat-label">Yıllık Deneyim</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Dekoratif Çiçekler -->
+        <div class="floating-flowers">
+            <div class="flower flower-1">🌸</div>
+            <div class="flower flower-2">🌺</div>
+            <div class="flower flower-3">🌻</div>
+            <div class="flower flower-4">🌷</div>
+            <div class="flower flower-5">🌹</div>
+        </div>
+    </section>
+    
+    <!-- ==================== ÖZELLİKLER BÖLÜMÜ ==================== -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card" data-animate="fade-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Aynı Gün Teslimat</h3>
+                    <p>Siparişinizi 16:00'a kadar verin, aynı gün kapınıza gelsin.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="150">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>%100 Taze Çiçek</h3>
+                    <p>Her gün ithal edilen en taze çiçeklerle hizmetinizdeyiz.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>7 Gün Garanti</h3>
+                    <p>Çiçeklerimiz 7 gün solmaz garantilidir.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="450">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>7/24 Destek</h3>
+                    <p>Uzman ekibimiz her zaman yanınızda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== HAKKIMIZDA BÖLÜMÜ ==================== -->
+    <section class="about" id="hakkimizda">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images" data-animate="fade-right">
+                    <div class="about-img main-img">
+                        <img src="img/about/1.jpg" alt="Düşler Bahçesi Çiçek Dükkanı" loading="lazy">
+                    </div>
+                    <div class="about-img floating-img">
+                        <img src="img/about/2.jpg" alt="Çiçek Aranjmanı" loading="lazy">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">25+</span>
+                        <span class="exp-text">Yıllık<br>Deneyim</span>
+                    </div>
+                </div>
+                
+                <div class="about-content" data-animate="fade-left">
+                    <span class="section-subtitle">Hakkımızda</span>
+                    <h2 class="section-title">1999'dan Beri <span class="text-gradient">Doğanın Güzelliğini</span> Paylaşıyoruz</h2>
+                    <p class="about-text">
+                        <strong>Düşler Bahçesi Çiçekçi</strong>, 1999 yılında Ankara'da kurulan bir aile işletmesidir. 
+                        Yıllardır müşterilerimize en kaliteli ve taze çiçekleri sunuyoruz.
+                    </p>
+                    <p class="about-text">
+                        Özel günlerinizi daha anlamlı kılmak için, her biri özenle hazırlanan 
+                        <em>çiçek aranjmanları</em> tasarlıyoruz. Organik yetiştirme yöntemleriyle 
+                        üretilen çiçeklerimiz, hem sağlıklı hem de uzun ömürlüdür.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Organik çiçek yetiştiriciliği</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Profesyonel florist ekibi</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Özel tasarım aranjmanlar</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Kurumsal çiçek hizmetleri</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#iletisim" class="btn btn-primary">
+                        <i class="fas fa-arrow-right"></i>
+                        Daha Fazla Bilgi
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== ÜRÜNLER BÖLÜMÜ ==================== -->
+    <section class="products" id="urunler">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-subtitle">Koleksiyonumuz</span>
+                <h2 class="section-title">Popüler <span class="text-gradient">Çiçeklerimiz</span></h2>
+                <p class="section-description">Sevdikleriniz için en güzel seçimler</p>
+            </div>
+            
+            <!-- Kategori Filtreleme -->
+            <div class="filter-buttons" data-animate="fade-up">
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="gul">Güller</button>
+                <button class="filter-btn" data-filter="orkide">Orkideler</button>
+                <button class="filter-btn" data-filter="buket">Buketler</button>
+                <button class="filter-btn" data-filter="saksi">Saksı Çiçekleri</button>
+            </div>
+            
+            <!-- Ürün Grid -->
+            <div class="products-grid">
+                <!-- Ürün 1 -->
+                <article class="product-card" data-category="gul" data-animate="fade-up">
+                    <div class="product-image">
+                        <img src="img/product/3.jpg" alt="Kırmızı Aşk Buketi" class="product-img" loading="lazy">
+                        <div class="product-badges">
+                            <span class="badge badge-popular">Popüler</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Favorilere Ekle">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Hızlı Bakış">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Gül Aranjmanı</span>
+                        <h3 class="product-title">Kırmızı Aşk Buketi</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(127)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">₺599</span>
+                            <span class="old-price">₺749</span>
+                        </div>
+                        <button class="btn btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Sepete Ekle
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Ürün 2 -->
+                <article class="product-card" data-category="orkide" data-animate="fade-up" data-delay="100">
+                    <div class="product-image">
+                        <img src="img/product/9.jpg" alt="Beyaz Orkide" class="product-img" loading="lazy">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Favorilere Ekle">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Hızlı Bakış">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Orkide</span>
+                        <h3 class="product-title">Beyaz Orkide</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(89)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">₺899</span>
+                        </div>
+                        <button class="btn btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Sepete Ekle
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Ürün 3 -->
+                <article class="product-card" data-category="buket" data-animate="fade-up" data-delay="200">
+                    <div class="product-image">
+                        <img src="img/product/6.jpg" alt="Bahar Bahçesi Buketi" class="product-img" loading="lazy">
+                        <div class="product-badges">
+                            <span class="badge badge-new">Yeni</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Favorilere Ekle">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Hızlı Bakış">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Karışık Buket</span>
+                        <h3 class="product-title">Bahar Bahçesi</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(156)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">₺449</span>
+                            <span class="old-price">₺549</span>
+                        </div>
+                        <button class="btn btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Sepete Ekle
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Ürün 4 -->
+                <article class="product-card" data-category="saksi" data-animate="fade-up" data-delay="300">
+                    <div class="product-image">
+                        <img src="img/product/2.jpg" alt="Sukulent Bahçesi" class="product-img" loading="lazy">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Favorilere Ekle">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Hızlı Bakış">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Saksı Çiçeği</span>
+                        <h3 class="product-title">Sukulent Bahçesi</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(67)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">₺349</span>
+                        </div>
+                        <button class="btn btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Sepete Ekle
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Ürün 5 -->
+                <article class="product-card" data-category="gul" data-animate="fade-up">
+                    <div class="product-image">
+                        <img src="img/product/5.jpg" alt="Pembe Rüya Güleri" class="product-img" loading="lazy">
+                        <div class="product-badges">
+                            <span class="badge badge-sale">%20 İndirim</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Favorilere Ekle">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Hızlı Bakış">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Gül Aranjmanı</span>
+                        <h3 class="product-title">Pembe Rüya</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(203)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">₺479</span>
+                            <span class="old-price">₺599</span>
+                        </div>
+                        <button class="btn btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Sepete Ekle
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Ürün 6 -->
+                <article class="product-card" data-category="orkide" data-animate="fade-up" data-delay="100">
+                    <div class="product-image">
+                        <img src="img/product/8.jpg" alt="Mor Orkide" class="product-img" loading="lazy">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Favorilere Ekle">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Hızlı Bakış">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Orkide</span>
+                        <h3 class="product-title">Mor Orkide</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(94)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">₺999</span>
+                        </div>
+                        <button class="btn btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Sepete Ekle
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Ürün 7 -->
+                <article class="product-card" data-category="buket" data-animate="fade-up" data-delay="200">
+                    <div class="product-image">
+                        <img src="img/product/1.jpg" alt="Beyaz Zambak Buketi" class="product-img" loading="lazy">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Favorilere Ekle">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Hızlı Bakış">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Buket</span>
+                        <h3 class="product-title">Beyaz Zambak</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(178)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">₺549</span>
+                        </div>
+                        <button class="btn btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Sepete Ekle
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Ürün 8 -->
+                <article class="product-card" data-category="saksi" data-animate="fade-up" data-delay="300">
+                    <div class="product-image">
+                        <img src="img/product/3.jpg" alt="Bonsai Ağacı" class="product-img" loading="lazy">
+                        <div class="product-badges">
+                            <span class="badge badge-limited">Sınırlı</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Favorilere Ekle">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Hızlı Bakış">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Saksı Çiçeği</span>
+                        <h3 class="product-title">Bonsai Ağacı</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(45)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">₺1299</span>
+                        </div>
+                        <button class="btn btn-add-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Sepete Ekle
+                        </button>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center" data-animate="fade-up">
+                <a href="#" class="btn btn-primary btn-lg">
+                    Tüm Ürünleri Gör
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== HİZMETLER BÖLÜMÜ ==================== -->
+    <section class="services" id="hizmetler">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-subtitle">Hizmetlerimiz</span>
+                <h2 class="section-title">Size Nasıl <span class="text-gradient">Yardımcı Olabiliriz?</span></h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-animate="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Düğün & Evlilik</h3>
+                    <p>Hayalinizdeki düğün için özel çiçek tasarımları, gelin buketleri ve salon süslemeleri.</p>
+                    <a href="#" class="service-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-animate="fade-up" data-delay="150">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Kurumsal Çözümler</h3>
+                    <p>Ofisleriniz için haftalık/aylık çiçek hizmetleri, etkinlik süslemeleri.</p>
+                    <a href="#" class="service-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-animate="fade-up" data-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Özel Günler</h3>
+                    <p>Doğum günü, yıldönümü, anneler günü için unutulmaz çiçek sürprizleri.</p>
+                    <a href="#" class="service-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-animate="fade-up" data-delay="450">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Eviniz İçin</h3>
+                    <p>Ev dekorasyonuna uygun iç mekan çiçekleri ve bakımı kolay bitkiler.</p>
+                    <a href="#" class="service-link">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== GALERİ BÖLÜMÜ ==================== -->
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-subtitle">Galeri</span>
+                <h2 class="section-title">Çalışmalarımızdan <span class="text-gradient">Kareler</span></h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item large" data-animate="fade-up">
+                    <img src="img/blog/blog3.jpg" alt="Gelin Buketi" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Gelin Buketi</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="100">
+                    <img src="img/about/2.jpg" alt="Düğün Süslemesi" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Düğün Süslemesi</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="200">
+                    <img src="img/about/1.jpg" alt="Özel Tasarım" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Özel Tasarım</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="300">
+                    <img src="img/product/1.jpg" alt="Kurumsal Çiçek" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Kurumsal</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="400">
+                    <img src="img/cart/3.jpg" alt="Sezonluk Çiçekler" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Sezonluk</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== YORUMLAR BÖLÜMÜ ==================== -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-subtitle">Müşteri Yorumları</span>
+                <h2 class="section-title">Müşterilerimiz <span class="text-gradient">Ne Diyor?</span></h2>
+            </div>
+            
+            <div class="testimonials-slider" data-animate="fade-up">
+                <div class="testimonial-card active">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Eşimin doğum günü için sipariş verdim. Çiçekler çok taze ve özenle hazırlanmıştı. 
+                        Teslimat da tam zamanında yapıldı. Kesinlikle tekrar tercih edeceğim!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>AY</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Ayşe Yılmaz</h4>
+                            <span>Ankara</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Kızımın düğünü için gelin buketi ve salon süslemelerini Düşler Bahçesi yaptı. 
+                        Her şey hayalimizdeki gibiydi. Profesyonel ekip, harika işçilik!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>MK</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mehmet Kaya</h4>
+                            <span>Çankaya</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Ofisimize haftalık çiçek hizmeti alıyoruz. Her hafta farklı ve güzel aranjmanlar 
+                        geliyor. Çalışanlarımız çok memnun. Teşekkürler Düşler Bahçesi!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>SD</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Selin Demir</h4>
+                            <span>Ofis Yöneticisi</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slider Kontrolleri -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev" aria-label="Önceki">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots">
+                        <button class="dot active" data-index="0"></button>
+                        <button class="dot" data-index="1"></button>
+                        <button class="dot" data-index="2"></button>
+                    </div>
+                    <button class="slider-btn next" aria-label="Sonraki">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== İLETİŞİM BÖLÜMÜ ==================== -->
+    <section class="contact" id="iletisim">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fade-right">
+                    <span class="section-subtitle">İletişim</span>
+                    <h2 class="section-title">Bizimle <span class="text-gradient">İletişime Geçin</span></h2>
+                    <p class="contact-text">
+                        Sorularınız mı var? Size yardımcı olmaktan mutluluk duyarız. 
+                        Aşağıdaki bilgilerden bize ulaşabilirsiniz.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text-info">
+                                <h4>Adres</h4>
+                                <p>Tunalı Hilmi Caddesi No:123<br>Çankaya/Ankara</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text-info">
+                                <h4>Telefon</h4>
+                                <p><a href="tel:+903121234567">+90 (312) 123 45 67</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text-info">
+                                <h4>E-posta</h4>
+                                <p><a href="mailto:info@duslerbahcesi.com">info@duslerbahcesi.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text-info">
+                                <h4>Çalışma Saatleri</h4>
+                                <p>Pazartesi - Cumartesi: 08:00 - 20:00<br>Pazar: 09:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper" data-animate="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Hızlı Mesaj Gönder</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Adınız *</label>
+                                <input type="text" id="name" name="name" required placeholder="Adınızı girin">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefon *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="05XX XXX XX XX">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-posta</label>
+                            <input type="email" id="email" name="email" placeholder="E-posta adresiniz">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Konu</label>
+                            <select id="subject" name="subject">
+                                <option value="">Konu seçin</option>
+                                <option value="siparis">Sipariş Bilgisi</option>
+                                <option value="teklif">Fiyat Teklifi</option>
+                                <option value="kurumsal">Kurumsal Hizmetler</option>
+                                <option value="diger">Diğer</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mesajınız *</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Mesajınızı yazın..."></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="privacy" required>
+                                <span class="checkmark"></span>
+                                <span class="checkbox-text">KVKK kapsamında bilgilerimin işlenmesini kabul ediyorum.</span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i>
+                            Mesaj Gönder
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== HARİTA BÖLÜMÜ ==================== -->
+    <section class="map-section">
+        <div class="map-container">
+            <div class="map-placeholder">
+                <i class="fas fa-map-marked-alt"></i>
+                <span>Google Haritalar Entegrasyonu</span>
+                <p>Tunalı Hilmi Caddesi No:123, Çankaya/Ankara</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Footer Column 1 - Hakkımızda -->
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-spa"></i>
+                        <span>Düşler Bahçesi</span>
+                    </a>
+                    <p class="footer-about">
+                        1999'dan beri Ankara'nın en güvenilir çiçekçisi. 
+                        Kalite, tazelik ve müşteri memnuniyeti bizim önceliğimizdir.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Footer Column 2 - Hızlı Linkler -->
+                <div class="footer-col">
+                    <h4>Hızlı Linkler</h4>
+                    <ul class="footer-links">
+                        <li><a href="#anasayfa">Ana Sayfa</a></li>
+                        <li><a href="#hakkimizda">Hakkımızda</a></li>
+                        <li><a href="#urunler">Çiçeklerimiz</a></li>
+                        <li><a href="#hizmetler">Hizmetler</a></li>
+                        <li><a href="#iletisim">İletişim</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 3 - Kategoriler -->
+                <div class="footer-col">
+                    <h4>Kategoriler</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Gül Aranjmanları</a></li>
+                        <li><a href="#">Orkideler</a></li>
+                        <li><a href="#">Buketler</a></li>
+                        <li><a href="#">Saksı Çiçekleri</a></li>
+                        <li><a href="#">Özel Tasarımlar</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 4 - İletişim -->
+                <div class="footer-col">
+                    <h4>İletişim</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Tunalı Hilmi Cad. No:123<br>Çankaya/Ankara</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+903121234567">+90 (312) 123 45 67</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@duslerbahcesi.com">info@duslerbahcesi.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 <strong>Düşler Bahçesi Çiçekçi</strong>. Tüm hakları saklıdır.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Gizlilik Politikası</a>
+                    <a href="#">Kullanım Koşulları</a>
+                    <a href="#">Çerez Politikası</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ==================== WHATSAPP BUTONU ==================== -->
+    <a href="https://wa.me/903121234567" class="whatsapp-btn" target="_blank" aria-label="WhatsApp ile iletişim">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- ==================== YUKARI ÇIK BUTONU ==================== -->
+    <button class="scroll-top" id="scrollTop" aria-label="Yukarı çık">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
